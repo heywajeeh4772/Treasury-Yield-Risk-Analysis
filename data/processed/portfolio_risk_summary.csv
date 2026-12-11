@@ -1,0 +1,7 @@
+Metric,Value
+Portfolio Value,5000000.0
+Total DV01,2080.0
+95% Historical VaR,18899.999999999996
+99% Historical VaR,31458.800000000036
+95% Expected Shortfall,26978.343949044593
+99% Expected Shortfall,39753.01587301588
